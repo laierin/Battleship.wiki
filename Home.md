@@ -1,5 +1,5 @@
 # This is my team 
-![](https://finalboss.io/wp-content/uploads/2019/02/pokemon-poll-top-banner.png)
+![](https://www.pngfind.com/pngs/m/579-5799575_photo-pikachufull1487287-pikachu-cute-hd-png-download.png)
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2OgKUb-3pbL7rTnU_liNGiINZiUdHr_xyjaDlqSu2lrXrFLrv)
 # Our Team Member
 ![](https://clubsports.gwu.edu/sites/g/files/zaxdzs2231/f/downloads/Badminton%20spring%202017.jpg)
