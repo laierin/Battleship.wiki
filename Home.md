@@ -1,5 +1,5 @@
 # This is my team 
-![](https://www.pngfind.com/pngs/m/579-5799575_photo-pikachufull1487287-pikachu-cute-hd-png-download.png)
+![](https://user-images.githubusercontent.com/55531055/65669857-dbce3d80-e076-11e9-9804-ebd494408c96.jpg)
 ![](https://cdn.kapwing.com/final_5d4e0019da050b001402f5d9_699623.jpg)
 # Our Team Member
 ![](https://clubsports.gwu.edu/sites/g/files/zaxdzs2231/f/downloads/Badminton%20spring%202017.jpg)
