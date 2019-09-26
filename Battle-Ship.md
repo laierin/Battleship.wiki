@@ -5,4 +5,4 @@
 Team member : Erin Lai, Alexson, Rui, Ralph
 
 ## **Overview**
-Battleship is a war-themed board game for two players in which the opponents try to guess the location of the other's various ships.
+Battleship is a war-themed board game for two players in which the opponents try to guess the location of the other's various ships.The object of the game is to guess the location of the ships each player hides on a plastic grid containing vertical and horizontal space coordinates. Players take turns calling out row and column coordinates on the other player's grid in an attempt to identify a square that contains a ship. 
