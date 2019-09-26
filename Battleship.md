@@ -17,9 +17,6 @@ Target Platform for Battleship is....
 
 The visual style will be a 10x10 2-dimensional grid. 
 
-# Graphical User Interface
+# Graphical User Interface (GUI)
 
-
-
-
-
+## Description of GUI
