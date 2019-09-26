@@ -16,3 +16,9 @@ The object of the game is to guess the location of the ships each player hides o
 Target Platform for Battleship is....
 
 The visual style will be a 10x10 2-dimensional grid. 
+
+# Graphical User Interface
+
+
+
+
