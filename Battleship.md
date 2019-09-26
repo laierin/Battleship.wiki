@@ -6,7 +6,7 @@ Team member : Erin Lai, Alexson, Rui, Ralph
 
 ![](https://user-images.githubusercontent.com/55531055/65675442-cb22c500-e080-11e9-8c32-957e3645d35b.jpeg)
 
-### **Overview**
+# **Overview**
 **What is a Battleship game? What is the targeted platform, visual style and audio style we plan to do?**
 
 Battleship is a war-themed board game for two players in which the opponents try to guess the location of the other's various ships.
