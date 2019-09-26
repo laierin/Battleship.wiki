@@ -1,5 +1,5 @@
 # This is My Team 
-
+![](https://i-ogp.pximg.net/c/w1050_q80_a2_g1_cr0:0.027:1:0.89/img-master/img/2018/09/02/17/17/37/70508283_p0_master1200.jpg)
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAkF_P5fwlXu5ZIOqDjYpavQdIKbcVUhlu1mOkqoy72yK2eTM6)
 # Our Team Member
 Team member : Erin Lai, Alexson, Rui, Ralph
