@@ -20,3 +20,7 @@ The visual style will be a 10x10 2-dimensional grid.
 # Graphical User Interface (GUI)
 
 ## Description of GUI
+
+# How to play?
+
+# Resource we need to prepare for battleship(images,sounds)
