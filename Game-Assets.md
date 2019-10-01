@@ -7,6 +7,9 @@
 
 ![](https://i.pinimg.com/originals/61/80/8f/61808ff1b802ef02959caa1694b752ff.gif)
 
+3. Background Image
+4. Marker Image
+
 # Game Audio
 1. Background Music
 2. Starting game sound
