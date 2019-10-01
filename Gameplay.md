@@ -1,5 +1,5 @@
 # Game Introduction
-Battleship is a strategy type guessing game for two players. The game have 5 kind of ships different and have it's specific size.
+Battleship is a strategy type guessing game for two players. The game have 5 kind of different ships and have it's specific size.
 
 # Ship
 In 2002, Hasbro renamed the Cruiser as Destroyer, taking three squares, and substituted a new two-square ship called the Patrol Boat.
