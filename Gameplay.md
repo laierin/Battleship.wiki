@@ -43,8 +43,10 @@ Both two player have a 10*10 grid map the ocean grid map place their ship and ha
 1. Each Player need to allocate their ship on the grid map, the position of ship can be marked or shaded.
 2. The ship can be put vertically or horizontally but cannot place diagonally and across grid spaces
 3. Players take turns firing shots by choosing out a grid coordinate to attack enemy ships.
-4. Player can view the attack result through the map, that have two type of marker to indicate player whether the shoot is miss or hit 
+4. Player can view the attack result through the map, if player hit the opponent then the coordinate will be mark by red.
 5. If each of the player's ship all been hit then the player loose the opponent win the game.
 
+#### Below picture show the Gaming process
 ![BattleShip_Gameplay](http://2.bp.blogspot.com/-O3xcRZK5Q3k/TZAGBZGyNnI/AAAAAAAAA4I/5zatn511COc/s1600/2.png)
+
 
