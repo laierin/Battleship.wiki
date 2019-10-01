@@ -16,4 +16,5 @@
 3. Win and Lose game sound
 4. Miss or Hit sound 
 5. Ship Destroy sound
+6. Menu Sound
 
