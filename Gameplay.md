@@ -40,7 +40,7 @@ Both two player have a 10*10 grid map the ocean grid map place their ship and ha
 ![BattleShip_Map](https://cdn.newsapi.com.au/image/v1/169891f9ee572d1f80e0a6e7bad453bd)
 
 # Game Mechanics
-Each Player need to allocate their ship on the grid map the placed place can be marked or shaded, then each player have a turn to chose the coordinate where their want to attack, if the attack hit the opponent shit, the opponent need to admit the attack hit! then attacker can mark the coordinate where being hit.
+Each Player need to allocate their ship on the grid map, the position of ship can be marked or shaded, then each player have a turn to chose the coordinate where their want to attack, if the attack hit the opponent shit,then attacker can mark the coordinate where being hit and continue, if it is miss then turn will be given to opponent.
 
 ![BattleShip_Gameplay](http://2.bp.blogspot.com/-O3xcRZK5Q3k/TZAGBZGyNnI/AAAAAAAAA4I/5zatn511COc/s1600/2.png)
 
