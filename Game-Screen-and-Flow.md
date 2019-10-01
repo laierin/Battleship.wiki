@@ -7,8 +7,17 @@
 ### Main Menu
 ![](https://www.video-games-museum.com/en/screenshots/Xbox%20360/2/47751-menu-Battleship.jpg)
 
-### Gameplay
-![](https://www.video-games-museum.com/en/screenshots/Xbox%20360/3/47751-ingame-Battleship.jpg)
+### New Game
+
+### Option
+
+### Place Ship
+![](https://user-images.githubusercontent.com/55531127/65932259-8b245f00-e43f-11e9-9760-7e1acd64d969.PNG)
+
+### Game Screen
+![](https://user-images.githubusercontent.com/55531127/65932272-97102100-e43f-11e9-96eb-be2bcf6965e6.PNG)
+
+### Result
 
 
 
