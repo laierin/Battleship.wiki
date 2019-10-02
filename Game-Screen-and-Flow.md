@@ -1,8 +1,8 @@
 ## **Battleship Games Flow**
-![](https://user-images.githubusercontent.com/55531127/65933169-105d4300-e443-11e9-940c-1b2942234f5b.png)
+![Game Flow](https://user-images.githubusercontent.com/55531127/66013846-58da3680-e4ff-11e9-8582-081f5f450351.jpg)
 
 ### Title Screen
-![](https://www.video-games-museum.com/en/screenshots/Xbox%20360/1/47751-title-Battleship.jpg)
+![Title Screen](https://www.video-games-museum.com/en/screenshots/Xbox%20360/1/47751-title-Battleship.jpg)
 
 ### Main Menu
 ![](https://www.video-games-museum.com/en/screenshots/Xbox%20360/2/47751-menu-Battleship.jpg)
