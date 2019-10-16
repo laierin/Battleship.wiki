@@ -1,1 +1,1 @@
-—All diffculty  had set to AIhard by default
+* All diffculty  had set to AIhard by default
