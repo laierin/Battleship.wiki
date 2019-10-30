@@ -1,5 +1,8 @@
 - [x] Game Screen Timer
-- [ ] Display score after game play
-- [ ] Game Pause
-- [ ] Music on off
+- [x] Display score after game play
+- [x] Game Pause
+- [x] Music on off
+- [x] Surrender
+- [x] Display Difficulty on game
+
 
